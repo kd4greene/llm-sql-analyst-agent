@@ -1,0 +1,6 @@
+openai
+pydantic
+duckdb
+pandas
+matplotlib
+tqdm

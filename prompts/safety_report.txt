@@ -1,0 +1,21 @@
+Your goal is to investigate potentially dangerous infrastructure incidents and produce a comprehensive markdown report named 'report.md' in the current directory, utilizing the available database tools.
+
+Make sure to perform the following steps during your analysis:
+1. Run `describe_database` on all tables (`requests`, `districts`, `events`) to learn about available columns.
+2. Execute SQL queries using `run_sql` to discover and analyze:
+   - Which districts have the highest concentrations of service requests.
+   - Any relationships or patterns regarding potentially hazardous incidents, categories, and priority classifications.
+   - The relationship between events (like weather or construction) and request spikes.
+3. Generate at least 3 distinct charts using the `create_chart` tool to back up your findings. For example:
+   - Requests by district.
+   - Incidents over time.
+   - Distribution of intake categories or priorities.
+4. Draft and save a detailed, professional markdown report named `report.md` using the `create_report` tool.
+
+Your final report MUST contain:
+- Executive Summary: A concise overview of your key findings.
+- Quantitative Results: At least 3 specific, reproducible metrics from your SQL queries.
+- Visualizations: Mention the names of your saved PNG charts and what they show.
+- Classification Analysis: A comparison showing how intake categories/priorities relate to potentially hazardous conditions or actual outcome status.
+- Caveats: Highlight limitations (e.g. demographic factors like population differences across districts, missing details, uncertain classifications, unresolved tickets).
+- Recommendation: One concrete, actionable focus area for the city to investigate further based on the findings.
